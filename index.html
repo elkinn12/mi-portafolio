@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mi portafolio</title>
+</head>
+<body>
+    <header>
+        <h1>Elkin Herrera Loor</h1>
+        <p>No importa lo lento que vayas mientras no te detengas</p>
+        <img src="mi-foto.jpg" alt="Elkin Herrera Loor" width="300">
+    </header>
+    <nav>   
+        <ul>
+            <li><a href="#sobremi">sobre mi</a>
+            </li>
+            <li><a href="#intereses">intereses</a>
+            </li>
+            <li><a href="#habilidades">habilidades</a>
+            </li>
+            <li><a href="#multimedia">multimedia</a>
+            </li>
+            <li><a href="#contacto">contacto</a>
+            </li>
+        </ul>
+    </nav>
+    <section id="sobremi"><h2>Sobre mi</h2>
+        <p>Mi nombre es<strong> Elkin Herrera Loor</strong> vivo en Vinces,tengo 19 años de edad, Estudio en la FAFI, sigo la carrera de<mark>
+        Ingenieria en Sistemas.</mark>
+    </p>
+        <p>
+            <em>Soy un estudiante que siempre esta dispuesto a aprender nuevas cosas.
+            aparte de estudiar me gusta mucho jugar futbol,entrenar,salir a trotar, escuchar musica y leer libros en mis tiempos libres. A dia de hoy 
+            estoy en tercer semestre de la carrera y me siento motivado y listo para seguir aprendiendo  y creciendo tanto en lo personal
+            como en lo academico. </em>
+            </p>
+       </section>
+<section id="intereses">  
+
+    <h2>Mis intereses</h2>
+    <ul>
+<li>Graduarme como Ingeniero en Sistemas</li>
+<li>Conseguir un trabajo donde me sienta comodo</li>
+<li>Poder ayudar a mis Padres</li>
+<li>Aprender a programar mejor</li>
+    </ul>
+</section>
+<section id="habilidades">
+    <h2>Habilidades</h2>
+<table border="1">
+    <thead>
+    <tr>
+    <th>Habilidades</th>
+    <th>Conocimientos</th>
+    </tr>
+    </thead>
+    <tbody> 
+        <tr>
+<td>Jugar Futbol</td>
+<td>Siempre me ha gustado jugar futbol,en canchas reducidas siento que juego mejor</td>
+        </tr>
+        <tr>
+            <td>Cocinar</td>
+            <td>Me gusta mucho cocinar y siento que se me da bien</td>
+        </tr>
+        <tr>
+            <td>Programacion</td>
+            <td>Me gusta mucho programar pero siento que me falta mucho por aprender</td>
+            </tr>
+            <tr>
+                <td>Entrenar</td>
+                <td>Me gusta mucho entrenar ya que siento que es una buena forma de liberar energia</td>
+            </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <td colspan="2">En resumen, me gusta hacer de todo un poco, no tengo problemas en entretenerme dentro o fuera de mi casa
+                siempre y cuando sea por algo que me apasione </td>
+        </tr>
+    </tfoot>
+</table>
+
+</section>
+<section id="multimedia">
+    <h2>Multimedia</h2>
+    <audio controls>
+        <source src="miudio.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+    </section>
+    <section id="contacto">
+    <h2>Contacto</h2>
+     <form action="#" method="get">
+            <div>
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" name="nombre_usuario" required>
+            </div>
+        
+            <div>
+                <label for="correo">Correo Electrónico:</label>
+
+                <input type="email" id="correo" name="correo_usuario" required>
+            </div>
+            <div>
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad_usuario" min="13">
+            </div>
+            <div>
+                <p>Género:</p>
+                <input type="radio" id="gen_masc" name="genero" value="masculino">
+                <label for="gen_masc">Masculino</label>
+                <br> 
+                <input type="radio" id="gen_fem" name="genero" value="femenino">
+                <label for="gen_fem">Femenino</label>
+            </div>
+            <div>
+                <p>¿Qué te interesa?</p>
+           
+                <input type="checkbox" id="int_proyectos" name="interes_proyectos">
+                <label for="int_proyectos">Aprender programacion</label>
+                <br>
+                <input type="checkbox" id="int_habilidades" name="interes_habilidades">
+                <label for="int_habilidades">Aprender matematicas</label>
+            </div>
+
+           
+            <div>
+                <label for="comentarios">Comentarios:</label>
+                <br>
+                <textarea id="comentarios" name="comentarios" rows="5" cols="40"></textarea>
+            </div>
+
+         
+            <div>
+                <button type="submit">Enviar Formulario</button>
+            </div>
+
+        </form>
+
+    </section>
+   <footer>
+        <p>
+            &copy; 2025 Elkin Herrera Loor | 
+            <a href="https://www.instagram.com/elkinhl_06/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </p>
+    </footer>
+    
+</body>
+</html>
